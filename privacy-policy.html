@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Kaps File Manager</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      font-family: Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+      color: #e8eef8;
+      background: #0b1220;
+    }
+    h1, h2 { color: #7ee0ff; }
+    h1 { font-size: 1.65rem; }
+    h2 { font-size: 1.15rem; margin-top: 1.75rem; }
+    a { color: #9ad8ff; }
+    .meta { color: #9aa7bd; font-size: 0.95rem; }
+    ul { padding-left: 1.2rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta">
+    <strong>Kaps File Manager</strong><br />
+    Android package: <code>com.kaps.filemanager</code><br />
+    Last updated: 27 November 2026<br />
+    Contact: <a href="mailto:batakda@gmail.com">batakda@gmail.com</a><br />
+    Terms: <a href="terms-of-use.html">Terms of Use</a>
+  </p>
+
+  <p>
+    This policy describes how the Android app <strong>Kaps File Manager</strong>
+    (“the app”) handles information. The app is a local file manager. Core browsing
+    and file tools work without creating an account with us. Optional cloud and
+    network features use accounts or servers that <em>you</em> choose.
+    This page is written to match the current app. It is not legal advice.
+  </p>
+
+  <h2>1. Information stored on your device</h2>
+  <p>
+    The app reads and writes files on storage you grant it access to (internal
+    storage, and SD / USB volumes when available). File contents stay on your
+    device or on destinations you pick (for example a folder you choose, a LAN
+    share, or your own cloud account).
+  </p>
+  <p>
+    The app also stores local preferences and working data on the device, such as
+    view/sort memory, pinned folders, Recycle Bin metadata, Document Scanner
+    history, and similar settings. An optional <strong>Safe Folder</strong> can
+    hold files you choose to protect; those files are encrypted on the device
+    (Android Keystore–backed AES-GCM) and unlocked with a PIN and/or device
+    biometrics. Safe Folder contents are not uploaded to our servers — we do not
+    operate a Kaps cloud for your files.
+  </p>
+
+  <h2>2. Optional cloud accounts (Drive / Dropbox / OneDrive)</h2>
+  <p>
+    If you tap <strong>Link</strong> for Google Drive, Dropbox, or OneDrive, the
+    app opens a browser sign-in (Custom Tabs / OAuth). After you authorize, the
+    app can list, download, upload, and manage files in that account within the
+    scopes you approve (for Google Drive, typically the non-restricted
+    <code>drive.file</code> scope — files you open or create with Kaps — unless a
+    different build is configured).
+  </p>
+  <p>
+    Access and refresh tokens are stored in the Android Keystore (encrypted on
+    device). The app database keeps account labels and Keystore aliases only —
+    not plaintext tokens. We do not receive your cloud password. You can unlink
+    an account in the app; uninstalling the app removes Keystore-held tokens.
+  </p>
+
+  <h2>3. Optional network features (Wi‑Fi FTP, LAN, SMB / SFTP)</h2>
+  <p>
+    <strong>Share this phone (Wi‑Fi FTP)</strong> can run a temporary FTP server
+    on your local network so a PC can transfer files. A session username and
+    password are required and stored in the Android Keystore — the app does not
+    start passwordless FTP.
+  </p>
+  <p>
+    <strong>Find &amp; connect</strong> can discover devices on your LAN
+    (standard network discovery / probes; no MAC address or ARP table scraping)
+    and let you save SMB, SFTP, or remote FTP profiles. Passwords for those
+    connections are stored in the Android Keystore; the database stores aliases
+    only. Traffic goes between your device and the servers you configure — not
+    through our servers.
+  </p>
+
+  <h2>4. System file picker</h2>
+  <p>
+    Linked cloud accounts and saved SMB / SFTP servers may appear under
+    <strong>Kaps File Manager</strong> in Android’s system file picker so other
+    apps can open or save files there if you choose. Safe Folder and Recycle Bin
+    are not exposed in that picker.
+  </p>
+
+  <h2>5. Advertising</h2>
+  <p>
+    The current Closed-testing / public builds ship with advertisements
+    <strong>off</strong>. The app may include Google AdMob and consent
+    (UMP) code so ads can be enabled in a later release. If ads are turned on,
+    AdMob and its partners may collect and share device and advertising
+    identifiers, app-interaction signals, and approximate location derived from
+    IP address in order to serve and measure ads. You can reset or limit your
+    advertising ID in Android settings and in your Google Account ad settings.
+  </p>
+  <p>
+    When ads are off, the app does not load AdMob or show a Remove-ads purchase
+    UI for that purpose.
+  </p>
+
+  <h2>6. Purchases</h2>
+  <p>
+    Real-money in-app products are not offered in the current release. The app
+    may include Google Play Billing so purchases (for example Remove ads) can be
+    added later. If you buy something through Google Play, payment details are
+    handled by Google, not by us.
+  </p>
+
+  <h2>7. Permissions</h2>
+  <p>Depending on Android version and features you use, the app may request:</p>
+  <ul>
+    <li>Storage / all-files access — to browse and manage files you choose</li>
+    <li>Network and Wi‑Fi state — for cloud OAuth, LAN, SMB/SFTP, and Wi‑Fi FTP</li>
+    <li>Notifications — for the Wi‑Fi FTP foreground service</li>
+    <li>Install / delete packages — App Manager and APK install helpers</li>
+    <li>Query installed apps — App Manager listing</li>
+    <li>Set wallpaper — when you set an image as wallpaper from the app</li>
+    <li>Billing — only if Play purchases are enabled later</li>
+  </ul>
+  <p>
+    The app does not request precise GPS, contacts, microphone, camera (except
+    where you use Document Scanner camera capture on supported devices), or SMS
+    for advertising or tracking.
+  </p>
+
+  <h2>8. Children</h2>
+  <p>
+    The store listing audience is teens and up. The app is not directed at
+    children under 13 and is not enrolled in Designed for Families. A younger
+    child may still use the app on a parent’s device. Please supervise storage,
+    network sharing, and any future ad interaction.
+  </p>
+
+  <h2>9. How to delete data</h2>
+  <ul>
+    <li><strong>Local files:</strong> manage or delete them in the app or with another file tool; Recycle Bin items can be restored or emptied in-app.</li>
+    <li><strong>Safe Folder:</strong> remove items in Safe Folder, or clear app storage / uninstall (uninstall permanently removes encrypted Safe Folder data).</li>
+    <li><strong>Cloud:</strong> unlink the account in <strong>Network → Cloud storage</strong>, and/or revoke app access in Google / Dropbox / Microsoft account settings.</li>
+    <li><strong>LAN / FTP passwords:</strong> remove saved servers in the app, or clear app storage / uninstall.</li>
+    <li><strong>Advertising ID</strong> (if ads are enabled later): use Android and Google ad settings to reset or limit it.</li>
+  </ul>
+  <p>For help, email <a href="mailto:batakda@gmail.com">batakda@gmail.com</a>.</p>
+
+  <h2>10. Changes</h2>
+  <p>
+    We may update this policy when the app’s data practices change (for example
+    if ads or paid Remove-ads go live). The “Last updated” date at the top will
+    change.
+  </p>
+</body>
+</html>
